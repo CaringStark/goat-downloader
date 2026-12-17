@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = ["snag-core", "snag-cli"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[profile.release]
+opt-level = "z"
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+panic = "abort"
+
+# MSVC 14.50 + cc-rs rejects -Z7 for ring's C build in debug.
+[profile.dev.package.ring]
+debug = false

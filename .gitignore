@@ -1,0 +1,32 @@
+# Rust
+rust/target/
+
+# Gradle / Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.iml
+.idea/
+
+# Release signing material (never commit)
+keystore/
+*.jks
+*.keystore
+android/keystore.properties
+
+# Local build artifacts / tooling / test output
+*.apk
+*.aab
+*.log
+.kotlin/
+work/
+tools/
+.dsh/
+phase*.png
+
+# Rust-generated Android artifacts
+android/app/src/main/jniLibs/
+
+# Internal development log (contains test/local details — keep local)
+PLAN.md

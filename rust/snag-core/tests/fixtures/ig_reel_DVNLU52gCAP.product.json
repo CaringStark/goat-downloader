@@ -1,0 +1,436 @@
+{
+ "__typename": "XIGPolarisVideoMedia",
+ "user": {
+  "pk": "497234441",
+  "username": "lanceoca",
+  "profile_pic_url": "https://scontent.cdninstagram.com/v/t51.82787-19/858088851_18638509903018442_8363143443460696812_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&ig_cache_key=GJNlJTPKeelBoDdCAOyqHOmm2g90bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NzAuQzMifQ%3D%3D&_nc_ohc=fVXA2wsX_kAQ7kNvwEaGM9Q&_nc_oc=AdptBL2F5U7xKTgk-qwrzaXcwB86bkG74lc0BoSKcURbK_n-LWE_WMV9JtuD6r08Ylo&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWFf0ATTCdmvHbpCy2zlZ_qzQri0YcOMdk8hMMSiAxJVA&oe=6B2707F6",
+  "seo_canonical_url": null,
+  "polaris_ordered_timeline_connection": {
+   "edges": [
+    {
+     "node": {
+      "__typename": "XIGPolarisImageMedia",
+      "pk": "3438453598448975393",
+      "__isXIGPolarisMedia": "XIGPolarisImageMedia",
+      "accessibility_caption": "Photo by Lance Oca on August 19, 2024.",
+      "caption": {
+       "text": "Jamie Lance Oca, USRN 🇺🇸🩺"
+      },
+      "code": "C-311SANv4h",
+      "seo_canonical_url": null,
+      "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/625960761_18305202070258151_1791573402194046059_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=ed-DAGMhYZgQ7kNvwHaet8s&_nc_oc=Adqe6oR7SXz3LzmWLP5SpHMexVvKFwBK1yHikGNYg5DaHJakqGp6hpCU3QNMRdkzc5Q&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXSH-bhK4x9e83clbtIVuVsHGlmJium0AiLrpFXK4Dnuw&oe=6B2710F8",
+      "media_type": 1,
+      "product_type": "feed",
+      "user": {
+       "pk": "497234441",
+       "username": "lanceoca",
+       "id": "17841400553237769"
+      },
+      "id": "POLARIS_3438453598448975393"
+     }
+    },
+    {
+     "node": {
+      "__typename": "XIGPolarisVideoMedia",
+      "pk": "3437699458992276258",
+      "__isXIGPolarisMedia": "XIGPolarisVideoMedia",
+      "accessibility_caption": "Video by Lance Oca on August 18, 2024.",
+      "caption": {
+       "text": "Ma, Pa.. USRN na ako!! 🇺🇸😭😭"
+      },
+      "code": "C-1KXG5yYMi",
+      "seo_canonical_url": null,
+      "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/830232930_18631409074018442_3241488394588773517_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=08AjJ06waSYQ7kNvwEOqoE0&_nc_oc=AdryfoFOj2tAgEL058xyHCidwdKZf0_Blxd-ZXq1GtwqSOo9kEjoghvNTB2s3U7qQKE&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWmaSz4Sb0crGXBk9yZRJnRaADyDl-VhVbFvLCtGGa0Ig&oe=6B273A12",
+      "media_type": 2,
+      "product_type": "clips",
+      "user": {
+       "pk": "497234441",
+       "username": "lanceoca",
+       "id": "17841400553237769"
+      },
+      "id": "POLARIS_3437699458992276258"
+     }
+    },
+    {
+     "node": {
+      "__typename": "XIGPolarisVideoMedia",
+      "pk": "3342057512771573565",
+      "__isXIGPolarisMedia": "XIGPolarisVideoMedia",
+      "accessibility_caption": "Video by Lance Oca on April 08, 2024.",
+      "caption": {
+       "text": "father's love indeed 🥺🥺"
+      },
+      "code": "C5hX5nTrNc9",
+      "seo_canonical_url": null,
+      "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/671030990_18580539727018442_6384332335430130316_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=UfoNGkRNYp0Q7kNvwEvcpsF&_nc_oc=AdrZzPHGbv3tDdhbDjiUV4wF8bgyTcO89C2TuwJBbYtrpHwyhZoiNNUzA_gRRNpBaEw&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWQWDGilxhFTzTyqF2W_sj0S-HufHcPTBruhunxACnOsA&oe=6B272D30",
+      "media_type": 2,
+      "product_type": "clips",
+      "user": {
+       "pk": "497234441",
+       "username": "lanceoca",
+       "id": "17841400553237769"
+      },
+      "id": "POLARIS_3342057512771573565"
+     }
+    },
+    {
+     "node": {
+      "__typename": "XIGPolarisVideoMedia",
+      "pk": "4052735864226414205",
+      "__isXIGPolarisMedia": "XIGPolarisVideoMedia",
+      "accessibility_caption": "Video by Lance Oca on December 15, 2026. May be an image of one or more people, hair and text.",
+      "caption": {
+       "text": "Love this dance 🥰🥰"
+      },
+      "code": "Dg-NcvTs359",
+      "seo_canonical_url": null,
+      "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/958297873_18657042415018442_4393943081941026311_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=9GEZDAzI1rUQ7kNvwFWcAjX&_nc_oc=AdoP6FwTSAIW_ww4uad01xrHvzwf7fiRMWR4Ja9Mvpo5qDgcgkxF-g6hTqnmJ01S2aU&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQXZKMLqxzyjfUFahOcHN87qlUOYtLFbnSL0xBI9sqtmCg&oe=6B2729FA",
+      "media_type": 2,
+      "product_type": "clips",
+      "user": {
+       "pk": "497234441",
+       "username": "lanceoca",
+       "id": "17841400553237769"
+      },
+      "id": "POLARIS_4052735864226414205"
+     }
+    },
+    {
+     "node": {
+      "__typename": "XIGPolarisVideoMedia",
+      "pk": "4052699426148739749",
+      "__isXIGPolarisMedia": "XIGPolarisVideoMedia",
+      "accessibility_caption": "Video by Lance Oca on December 15, 2026. May be an image of one or more people, purse, sling and text.",
+      "caption": {
+       "text": "Bestie fitcheckk 🕺🏻💃🏻"
+      },
+      "code": "Dg-FKftBmql",
+      "seo_canonical_url": null,
+      "display_uri": "https://scontent.cdninstagram.com/v/t51.71878-15/958218223_1200876902889134_3408729882671435201_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=1DLwv2AysJ4Q7kNvwHn2Kl1&_nc_oc=AdriO7m_XhPQmiPbN0hUPIj-KqOm53ZLGi59YTvF4THTEM1dTtRFtC0urYACgSNwDWc&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQUzn6Rhd57PWWIG1j03Zf8YDMjsVmooO4SVFyLp0FVr2g&oe=6B271D6C",
+      "media_type": 2,
+      "product_type": "clips",
+      "user": {
+       "pk": "497234441",
+       "username": "lanceoca",
+       "id": "17841400553237769"
+      },
+      "id": "POLARIS_4052699426148739749"
+     }
+    },
+    {
+     "node": {
+      "__typename": "XIGPolarisCarouselMedia",
+      "pk": "4052601575244306432",
+      "__isXIGPolarisMedia": "XIGPolarisCarouselMedia",
+      "accessibility_caption": "Photo by Lance Oca on December 15, 2026.",
+      "caption": {
+       "text": "okay na to 😌😌"
+      },
+      "code": "Dg9u6k8oBgA",
+      "seo_canonical_url": null,
+      "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/958165948_18656939002018442_2968067669204888587_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=wykgK_zbDN8Q7kNvwHXLQEl&_nc_oc=AdoR0trhmksPUQcNwHcG7CxyzzlA0RiSVB3TpyRV7CoPmVHnQECXTfEN3cc0PJmueLA&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVX_1GpboytjPUlp4EC7ZNlQ4WdnZhNsGVAdw9SUETyQg&oe=6B2708EB",
+      "media_type": 8,
+      "product_type": "carousel_container",
+      "user": {
+       "pk": "497234441",
+       "username": "lanceoca",
+       "id": "17841400553237769"
+      },
+      "carousel_media_count": 3,
+      "id": "POLARIS_4052601575244306432"
+     }
+    },
+    {
+     "node": {
+      "__typename": "XIGPolarisVideoMedia",
+      "pk": "4052326849065157764",
+      "__isXIGPolarisMedia": "XIGPolarisVideoMedia",
+      "accessibility_caption": "Video by Lance Oca on December 14, 2026. May be a selfie of one or more people, hair, people smiling and text.",
+      "caption": {
+       "text": "uhm, morning fitcheck? 👋🏻😅"
+      },
+      "code": "Dg8wcyQToSE",
+      "seo_canonical_url": null,
+      "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/958127463_18656760490018442_6625457846256559451_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=9nNGzHTG9xMQ7kNvwEQNuLY&_nc_oc=AdoomHnOkoiS0fm3g7u-hgBJn3kTgqZySqzDaojw6hKG3NYPcHBsTMBlSYYGeXPcOG4&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUsXPIeUkzvzM1AG_OSQj5fmh5XhoHloDT7FJjPs3kRhg&oe=6B270BAF",
+      "media_type": 2,
+      "product_type": "clips",
+      "user": {
+       "pk": "497234441",
+       "username": "lanceoca",
+       "id": "17841400553237769"
+      },
+      "id": "POLARIS_4052326849065157764"
+     }
+    },
+    {
+     "node": {
+      "__typename": "XIGPolarisCarouselMedia",
+      "pk": "4051773896500720553",
+      "__isXIGPolarisMedia": "XIGPolarisCarouselMedia",
+      "accessibility_caption": "Photo by Lance Oca on December 13, 2026.",
+      "caption": {
+       "text": "Happiest Birthday Ma, I love and appreciate you!! 🤍🤍"
+      },
+      "code": "Dg6yuRDIDOp",
+      "seo_canonical_url": null,
+      "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/958331396_18656405992018442_5504272873933452597_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=76MqGx82UnQQ7kNvwGouTv1&_nc_oc=AdroPjILl3aU4Jvr4fZkKcHPt1Ff9G1KHLkCc-PGWw0QyRoMDn_CnAwluQyALISXeBo&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQURNoS6Q_YcqDWq6JaOa1Qs4CybnMrkbsDEDZIsAXYbSQ&oe=6B2737D9",
+      "media_type": 8,
+      "product_type": "carousel_container",
+      "user": {
+       "pk": "497234441",
+       "username": "lanceoca",
+       "id": "17841400553237769"
+      },
+      "carousel_media_count": 7,
+      "id": "POLARIS_4051773896500720553"
+     }
+    },
+    {
+     "node": {
+      "__typename": "XIGPolarisVideoMedia",
+      "pk": "4051569371872415704",
+      "__isXIGPolarisMedia": "XIGPolarisVideoMedia",
+      "accessibility_caption": "Video by Lance Oca on December 13, 2026. May be an image of hairpin and text.",
+      "caption": {
+       "text": "cutest photobooth 🫶🏻🫶🏻"
+      },
+      "code": "Dg6EOCpTs_Y",
+      "seo_canonical_url": null,
+      "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/958901148_18656311303018442_6333022820929118730_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=DuLptZTEclcQ7kNvwG6HngD&_nc_oc=AdqwTkOuTB-1KZTHSBbqEafUVgmXsqAz7sDE5oy7XYQnLzITN3CfZhogWrx5b4CYtdE&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQXDelAF1-q8OHWM-akDqVfaMJ3vg8pn-DyFvNye6zAJYQ&oe=6B2730F0",
+      "media_type": 2,
+      "product_type": "clips",
+      "user": {
+       "pk": "497234441",
+       "username": "lanceoca",
+       "id": "17841400553237769"
+      },
+      "id": "POLARIS_4051569371872415704"
+     }
+    },
+    {
+     "node": {
+      "__typename": "XIGPolarisVideoMedia",
+      "pk": "4050926675413785328",
+      "__isXIGPolarisMedia": "XIGPolarisVideoMedia",
+      "accessibility_caption": "Video by Lance Oca on December 12, 2026. May be a selfie of one or more people, biceps, people standing, activewear and text.",
+      "caption": {
+       "text": "POV: Naging besties mo na ang concierge team sa Myspace Hotel BGC 😅😅\nBook on Hotel MySpace @ BGC official website using promo code LANCEOCA10 for 10% OFF your stay! Valid until January 31, 2026."
+      },
+      "code": "Dg3yFk7MVrw",
+      "seo_canonical_url": null,
+      "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/953789967_18656407201018442_2599355510573648530_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=lUWNow47fFQQ7kNvwHZcfWf&_nc_oc=AdrfP7btbS0FXa8So9Hu60CW20EX_hX-TOCbG8jLfh7BSnKF0VSyebXsJ3x5CZnqgNY&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQVYFLEWI52oI6RAQgJJKEqsCiFPhVWgWhbiS4byYf9xiQ&oe=6B2732AC",
+      "media_type": 2,
+      "product_type": "clips",
+      "user": {
+       "pk": "497234441",
+       "username": "lanceoca",
+       "id": "17841400553237769"
+      },
+      "id": "POLARIS_4050926675413785328"
+     }
+    },
+    {
+     "node": {
+      "__typename": "XIGPolarisVideoMedia",
+      "pk": "4049053966072918334",
+      "__isXIGPolarisMedia": "XIGPolarisVideoMedia",
+      "accessibility_caption": "Video by 𝐆𝐀𝐘𝐋𝐄 on December 10, 2026. May be an image of one or more people, outdoors and text.",
+      "caption": {
+       "text": "Some people make life sweeter just by being in it.  More than a decade of friendship, endless support, good advice, and celebrating life’s little wins together. Grateful for a best friend who makes every day feel like Christmas. Celebrating friendship and sweet moments with Cadbury Dairy Milk! 💜 @cadburyphl #CadburyPH #YouMakeEverydayFeelLikeChristmas #ChristmasWithCadbury"
+      },
+      "code": "DgxISEcKbE-",
+      "seo_canonical_url": null,
+      "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/950557501_18662740024038304_4010478448637686673_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=_GW0NiB_JEQQ7kNvwGA9Ncs&_nc_oc=AdqVq5I2TP3zCfOPFi8uFPosKLYsjrg1dyLXf5_gy6qTHcZiEzbeFV8p02TsFoni9xw&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQWAo7vdTkZ7Gq0QsGkdjRLD6pIaJPA9FNyHQzm93qQk1Q&oe=6B2729C9",
+      "media_type": 2,
+      "product_type": "clips",
+      "user": {
+       "pk": "1360102303",
+       "username": "thatsellengayle",
+       "id": "17841401149111251"
+      },
+      "id": "POLARIS_4049053966072918334"
+     }
+    },
+    {
+     "node": {
+      "__typename": "XIGPolarisVideoMedia",
+      "pk": "4048437000380797800",
+      "__isXIGPolarisMedia": "XIGPolarisVideoMedia",
+      "accessibility_caption": "Video by Lance Oca on December 09, 2026. May be an image of overcoat, wingtip shoes, suit, blazer and text.",
+      "caption": {
+       "text": "winter fitcheck ☕️🌨️"
+      },
+      "code": "Dgu8ACXPtNo",
+      "seo_canonical_url": null,
+      "display_uri": "https://scontent.cdninstagram.com/v/t51.82787-15/952328307_18654347260018442_6211391565568027038_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=hLJzyYU36oAQ7kNvwHaL1UW&_nc_oc=AdrAQ79NpgTtLGQlEWxUckWgTW1kIkV7P0NlOklejfu1E1laAAXfr9HS9Qx6iWcDmdc&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQWvf7ny9XsfvKcfLAbo2GAYoatdJAL-sJoZr45wlGlFng&oe=6B2711BB",
+      "media_type": 2,
+      "product_type": "clips",
+      "user": {
+       "pk": "497234441",
+       "username": "lanceoca",
+       "id": "17841400553237769"
+      },
+      "id": "POLARIS_4048437000380797800"
+     }
+    }
+   ]
+  },
+  "id": "17841400553237769",
+  "is_unpublished": false,
+  "full_name": "Lance Oca",
+  "is_verified": true,
+  "is_private": false,
+  "__typename": "User",
+  "profile_image_uri": "https://scontent.cdninstagram.com/v/t51.82787-19/858088851_18638509903018442_8363143443460696812_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&ig_cache_key=GJNlJTPKeelBoDdCAOyqHOmm2g90bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy43NzAuQzMifQ%3D%3D&_nc_ohc=fVXA2wsX_kAQ7kNvwEaGM9Q&_nc_oc=AdptBL2F5U7xKTgk-qwrzaXcwB86bkG74lc0BoSKcURbK_n-LWE_WMV9JtuD6r08Ylo&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQWFf0ATTCdmvHbpCy2zlZ_qzQri0YcOMdk8hMMSiAxJVA&oe=6B2707F6"
+ },
+ "__isXIGPolarisMedia": "XIGPolarisVideoMedia",
+ "pk": "3840775872235708431",
+ "code": "DVNLU52gCAP",
+ "taken_at": 1772076200,
+ "media_type": 2,
+ "product_type": "clips",
+ "coauthor_producers": [],
+ "ai_label_info": null,
+ "location": null,
+ "clips_metadata": {
+  "music_info": {
+   "music_asset_info": {
+    "audio_cluster_id": "613780965138542",
+    "title": "So Easy (To Fall In Love)",
+    "display_artist": "Olivia Dean",
+    "is_explicit": false
+   },
+   "music_consumption_info": {
+    "should_mute_audio": false,
+    "should_mute_audio_reason": "",
+    "is_trending_in_clips": false,
+    "audio_filter_infos": []
+   }
+  },
+  "original_sound_info": null
+ },
+ "seo_canonical_url": null,
+ "like_count": 3,
+ "like_and_view_counts_disabled": true,
+ "comment_count": 6,
+ "commenting_disabled_for_viewer": null,
+ "caption": {
+  "pk": "18095680037475114",
+  "has_translation": null,
+  "text": "clingy naman ng bebe na yan 😂😂",
+  "created_at": 1772076201
+ },
+ "caption_is_edited": false,
+ "original_height": 640,
+ "original_width": 360,
+ "id": "POLARIS_3840775872235708431",
+ "display_uri": "https://scontent.cdninstagram.com/v/t51.71878-15/642489697_931785695971440_3837333144664180149_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=4CEDm_x8XckQ7kNvwHQGrGA&_nc_oc=Adq4WStQyzBDjXF4Wa51UPLVUJYmYdz9ASa-llns2mr3N1OUslAD6OORL32oFvGPIH0&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQ1Ciw8FQoVCAAAAA&oh=00_AQWtFob2_XRhj14WtYC_j6VqfMnX6M2v_ogUc7XD9A-Q-g&oe=6B270BB2",
+ "image_versions2": {
+  "additional_candidates": {
+   "first_frame": {
+    "url": "https://instagram.fabv2-2.fna.fbcdn.net/v/t51.71878-15/641169884_857962647303705_8036624504236543701_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fYWRkaXRpb25hbF9jb3Zlcl9mcmFtZS5DMy5fTCJ9&_nc_ohc=H0OWROubsN8Q7kNvwELu3-M&_nc_oc=AdpldXU2E98WHSePXsvy_fLnsaWrR4o7WOBvT1P6y2JbE_LrbMlMElG43QY0lyOrPJA&_nc_zt=23&_nc_ht=instagram.fabv2-2.fna&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQlBhUKLDwVCBUGJQQAAAA&oh=00_AQW2U4QAbJHLohwmreBbsN9aqcsiyQ-G4wYUcjOO-spFsA&oe=6B271127"
+   }
+  },
+  "candidates": [
+   {
+    "url": "https://instagram.fabv2-2.fna.fbcdn.net/v/t51.71878-15/642489697_931785695971440_3837333144664180149_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=Mzg0MDc3NTg3MjIzNTcwODQzMTE3OTQ5MTM1MDg0MTAxOTI2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fbmZyYW1lX2NvdmVyX2ZyYW1lLkMzLl9LIn0%3D&_nc_ohc=4CEDm_x8XckQ7kNvwHQGrGA&_nc_oc=Adq4WStQyzBDjXF4Wa51UPLVUJYmYdz9ASa-llns2mr3N1OUslAD6OORL32oFvGPIH0&_nc_zt=23&_nc_ht=instagram.fabv2-2.fna&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQlBhUKLDwVCBUIJQQAAAA&oh=00_AQWV_5j-jZbfO8kWLYLfVmSdWmAIANEOyfCDH6kDEiIlXg&oe=6B270BB2",
+    "height": 1136,
+    "width": 640
+   },
+   {
+    "url": "https://instagram.fabv2-2.fna.fbcdn.net/v/t51.71878-15/642489697_931785695971440_3837333144664180149_n.jpg?stp=dst-jpg_e15_p480x480_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=Mzg0MDc3NTg3MjIzNTcwODQzMTE3OTQ5MTM1MDg0MTAxOTI2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fbmZyYW1lX2NvdmVyX2ZyYW1lLkMzLl9BIn0%3D&_nc_ohc=4CEDm_x8XckQ7kNvwHQGrGA&_nc_oc=Adq4WStQyzBDjXF4Wa51UPLVUJYmYdz9ASa-llns2mr3N1OUslAD6OORL32oFvGPIH0&_nc_zt=23&_nc_ht=instagram.fabv2-2.fna&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQlBhUKLDwVCBUIJQQAAAA&oh=00_AQVJzfHV3a1YY4CBoze82V39neMGH5xgVl4_GkxODHcsfg&oe=6B270BB2",
+    "height": 852,
+    "width": 480
+   },
+   {
+    "url": "https://instagram.fabv2-2.fna.fbcdn.net/v/t51.71878-15/642489697_931785695971440_3837333144664180149_n.jpg?stp=dst-jpg_e15_p320x320_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=Mzg0MDc3NTg3MjIzNTcwODQzMTE3OTQ5MTM1MDg0MTAxOTI2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fbmZyYW1lX2NvdmVyX2ZyYW1lLkMzLl9BIn0%3D&_nc_ohc=4CEDm_x8XckQ7kNvwHQGrGA&_nc_oc=Adq4WStQyzBDjXF4Wa51UPLVUJYmYdz9ASa-llns2mr3N1OUslAD6OORL32oFvGPIH0&_nc_zt=23&_nc_ht=instagram.fabv2-2.fna&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQlBhUKLDwVCBUIJQQAAAA&oh=00_AQWwAHWUlP9SpJJurXvRYSQFdooCxpk_lJ9AE3rBXfE3cA&oe=6B270BB2",
+    "height": 568,
+    "width": 320
+   },
+   {
+    "url": "https://instagram.fabv2-2.fna.fbcdn.net/v/t51.71878-15/642489697_931785695971440_3837333144664180149_n.jpg?stp=dst-jpg_e15_p240x240_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=Mzg0MDc3NTg3MjIzNTcwODQzMTE3OTQ5MTM1MDg0MTAxOTI2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fbmZyYW1lX2NvdmVyX2ZyYW1lLkMzLl9BIn0%3D&_nc_ohc=4CEDm_x8XckQ7kNvwHQGrGA&_nc_oc=Adq4WStQyzBDjXF4Wa51UPLVUJYmYdz9ASa-llns2mr3N1OUslAD6OORL32oFvGPIH0&_nc_zt=23&_nc_ht=instagram.fabv2-2.fna&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQlBhUKLDwVCBUIJQQAAAA&oh=00_AQXyB7KASEMa7LevdNvKek2dQshf7mHUQ3GxAKWhEt90gg&oe=6B270BB2",
+    "height": 426,
+    "width": 240
+   },
+   {
+    "url": "https://instagram.fabv2-2.fna.fbcdn.net/v/t51.71878-15/642489697_931785695971440_3837333144664180149_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s640x639_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=Mzg0MDc3NTg3MjIzNTcwODQzMTE3OTQ5MTM1MDg0MTAxOTI2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fbmZyYW1lX2NvdmVyX2ZyYW1lLkMzLl9GIn0%3D&_nc_ohc=4CEDm_x8XckQ7kNvwHQGrGA&_nc_oc=Adq4WStQyzBDjXF4Wa51UPLVUJYmYdz9ASa-llns2mr3N1OUslAD6OORL32oFvGPIH0&_nc_zt=23&_nc_ht=instagram.fabv2-2.fna&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQlBhUKLDwVCBUIJQQAAAA&oh=00_AQUYIOqHP4slD-VDJKDkM46scwiNY0OG4ut696_bOYoXRg&oe=6B270BB2",
+    "height": 640,
+    "width": 640
+   },
+   {
+    "url": "https://instagram.fabv2-2.fna.fbcdn.net/v/t51.71878-15/642489697_931785695971440_3837333144664180149_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s640x639_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=Mzg0MDc3NTg3MjIzNTcwODQzMTE3OTQ5MTM1MDg0MTAxOTI2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fbmZyYW1lX2NvdmVyX2ZyYW1lLkMzLl9GIn0%3D&_nc_ohc=4CEDm_x8XckQ7kNvwHQGrGA&_nc_oc=Adq4WStQyzBDjXF4Wa51UPLVUJYmYdz9ASa-llns2mr3N1OUslAD6OORL32oFvGPIH0&_nc_zt=23&_nc_ht=instagram.fabv2-2.fna&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQlBhUKLDwVCBUIJQQAAAA&oh=00_AQUYIOqHP4slD-VDJKDkM46scwiNY0OG4ut696_bOYoXRg&oe=6B270BB2",
+    "height": 640,
+    "width": 640
+   },
+   {
+    "url": "https://instagram.fabv2-2.fna.fbcdn.net/v/t51.71878-15/642489697_931785695971440_3837333144664180149_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s640x639_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=Mzg0MDc3NTg3MjIzNTcwODQzMTE3OTQ5MTM1MDg0MTAxOTI2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fbmZyYW1lX2NvdmVyX2ZyYW1lLkMzLl9GIn0%3D&_nc_ohc=4CEDm_x8XckQ7kNvwHQGrGA&_nc_oc=Adq4WStQyzBDjXF4Wa51UPLVUJYmYdz9ASa-llns2mr3N1OUslAD6OORL32oFvGPIH0&_nc_zt=23&_nc_ht=instagram.fabv2-2.fna&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQlBhUKLDwVCBUIJQQAAAA&oh=00_AQUYIOqHP4slD-VDJKDkM46scwiNY0OG4ut696_bOYoXRg&oe=6B270BB2",
+    "height": 640,
+    "width": 640
+   },
+   {
+    "url": "https://instagram.fabv2-2.fna.fbcdn.net/v/t51.71878-15/642489697_931785695971440_3837333144664180149_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s480x480_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=Mzg0MDc3NTg3MjIzNTcwODQzMTE3OTQ5MTM1MDg0MTAxOTI2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fbmZyYW1lX2NvdmVyX2ZyYW1lLkMzLl9EIn0%3D&_nc_ohc=4CEDm_x8XckQ7kNvwHQGrGA&_nc_oc=Adq4WStQyzBDjXF4Wa51UPLVUJYmYdz9ASa-llns2mr3N1OUslAD6OORL32oFvGPIH0&_nc_zt=23&_nc_ht=instagram.fabv2-2.fna&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQlBhUKLDwVCBUIJQQAAAA&oh=00_AQUxdMNpBh0Ci6Fu0Jqr6yO233pBkPgNOy563G9QWNAccg&oe=6B270BB2",
+    "height": 480,
+    "width": 480
+   },
+   {
+    "url": "https://instagram.fabv2-2.fna.fbcdn.net/v/t51.71878-15/642489697_931785695971440_3837333144664180149_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s320x320_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=Mzg0MDc3NTg3MjIzNTcwODQzMTE3OTQ5MTM1MDg0MTAxOTI2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fbmZyYW1lX2NvdmVyX2ZyYW1lLkMzLl9EIn0%3D&_nc_ohc=4CEDm_x8XckQ7kNvwHQGrGA&_nc_oc=Adq4WStQyzBDjXF4Wa51UPLVUJYmYdz9ASa-llns2mr3N1OUslAD6OORL32oFvGPIH0&_nc_zt=23&_nc_ht=instagram.fabv2-2.fna&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQlBhUKLDwVCBUIJQQAAAA&oh=00_AQW6XjrdQqufNCr8IYO4hdsmnVi0j-R2L9mm0tMbZgV-uA&oe=6B270BB2",
+    "height": 320,
+    "width": 320
+   },
+   {
+    "url": "https://instagram.fabv2-2.fna.fbcdn.net/v/t51.71878-15/642489697_931785695971440_3837333144664180149_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s240x240_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=Mzg0MDc3NTg3MjIzNTcwODQzMTE3OTQ5MTM1MDg0MTAxOTI2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fbmZyYW1lX2NvdmVyX2ZyYW1lLkMzLl9EIn0%3D&_nc_ohc=4CEDm_x8XckQ7kNvwHQGrGA&_nc_oc=Adq4WStQyzBDjXF4Wa51UPLVUJYmYdz9ASa-llns2mr3N1OUslAD6OORL32oFvGPIH0&_nc_zt=23&_nc_ht=instagram.fabv2-2.fna&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQlBhUKLDwVCBUIJQQAAAA&oh=00_AQV-b8_jBPluVPV0zuJepoar4Yr0Z1gMvRBOp6VolE4JHA&oe=6B270BB2",
+    "height": 240,
+    "width": 240
+   },
+   {
+    "url": "https://instagram.fabv2-2.fna.fbcdn.net/v/t51.71878-15/642489697_931785695971440_3837333144664180149_n.jpg?stp=c0.248.640.640a_dst-jpg_e15_s150x150_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=Mzg0MDc3NTg3MjIzNTcwODQzMTE3OTQ5MTM1MDg0MTAxOTI2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fbmZyYW1lX2NvdmVyX2ZyYW1lLkMzLl9EIn0%3D&_nc_ohc=4CEDm_x8XckQ7kNvwHQGrGA&_nc_oc=Adq4WStQyzBDjXF4Wa51UPLVUJYmYdz9ASa-llns2mr3N1OUslAD6OORL32oFvGPIH0&_nc_zt=23&_nc_ht=instagram.fabv2-2.fna&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_ss=7e789&_nc_ct=FQQlBhUKLDwVCBUIJQQAAAA&oh=00_AQWFvriKP-u9VYLfGeYm1C6qXxC0JnGel2aDJ_tD58rTYw&oe=6B270BB2",
+    "height": 150,
+    "width": 150
+   }
+  ]
+ },
+ "has_audio": true,
+ "is_dash_eligible": null,
+ "number_of_qualities": null,
+ "video_dash_manifest": null,
+ "video_versions": [
+  {
+   "type": 101,
+   "url": "https://instagram.fabv2-2.fna.fbcdn.net/o1/v/t2/f2/m86/AQMCalTyHXplaJhMVbsQ_0Zu66w-F0QvU5WMW4ATf7iIoveE3tEiCrJjlwtIPcj21A0hZQRzIKLgj8Ip5UqAOBQ.mp4?_nc_cat=110&_nc_oc=Adq-VVwxfB2aZ5rOvLAd3oRXe_8_0jBQZViFxMbEsMmt6x09y-mNC-7IafVxHE9lLCs&_nc_sid=5e9851&_nc_ht=instagram.fabv2-2.fna.fbcdn.net&_nc_ohc=xzkIHKVBfIoQ7kNvwE8Um-G&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuMzYwLmRhc2hfYmFzZWxpbmVfM192MSIsInhwdl9hc3NldF9pZCI6MTc5NDkxMzUwMjQxMDE5MjYsImFzc2V0X2FnZV9kYXlzIjoyOTIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=566b6864e2f9f36c&_nc_vs=HBksFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNjE0MDU2MDQyOTQ5MzkyXzg5MjA1MDk3ODEyMjUzMzc5My5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ZDNENBQjg2Q0VFNTU3RkU5NDZBQUYzNTNGNDFGNkI3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbM6JiSlaniPxUCKAJDMywXQC4Q5WBBiTcYEmRhc2hfYmFzZWxpbmVfM192MREAdf4HZeadAQA&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_11yKdpJJiG-U6BdfA9G2iGCSOE9-WYJ2IUTi-Oclsh8xOccElYaD4rJPEVOZaQzN7pwGIUEDc77w9JSA2wlYl0XBZj6W5lBwr-i4uyQ0ycA3xsQoNf-UZccFM&oh=00_AQW4GO7eDb99jNqCModImcyOsJWpGlVUVRmoQ7qvpW2G5Q&oe=6B23441A"
+  },
+  {
+   "type": 102,
+   "url": "https://instagram.fabv2-2.fna.fbcdn.net/o1/v/t2/f2/m86/AQMCalTyHXplaJhMVbsQ_0Zu66w-F0QvU5WMW4ATf7iIoveE3tEiCrJjlwtIPcj21A0hZQRzIKLgj8Ip5UqAOBQ.mp4?_nc_cat=110&_nc_oc=Adq-VVwxfB2aZ5rOvLAd3oRXe_8_0jBQZViFxMbEsMmt6x09y-mNC-7IafVxHE9lLCs&_nc_sid=5e9851&_nc_ht=instagram.fabv2-2.fna.fbcdn.net&_nc_ohc=xzkIHKVBfIoQ7kNvwE8Um-G&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuMzYwLmRhc2hfYmFzZWxpbmVfM192MSIsInhwdl9hc3NldF9pZCI6MTc5NDkxMzUwMjQxMDE5MjYsImFzc2V0X2FnZV9kYXlzIjoyOTIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=566b6864e2f9f36c&_nc_vs=HBksFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNjE0MDU2MDQyOTQ5MzkyXzg5MjA1MDk3ODEyMjUzMzc5My5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ZDNENBQjg2Q0VFNTU3RkU5NDZBQUYzNTNGNDFGNkI3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbM6JiSlaniPxUCKAJDMywXQC4Q5WBBiTcYEmRhc2hfYmFzZWxpbmVfM192MREAdf4HZeadAQA&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_11yKdpJJiG-U6BdfA9G2iGCSOE9-WYJ2IUTi-Oclsh8xOccElYaD4rJPEVOZaQzN7pwGIUEDc77w9JSA2wlYl0XBZj6W5lBwr-i4uyQ0ycA3xsQoNf-UZccFM&oh=00_AQW4GO7eDb99jNqCModImcyOsJWpGlVUVRmoQ7qvpW2G5Q&oe=6B23441A"
+  },
+  {
+   "type": 103,
+   "url": "https://instagram.fabv2-2.fna.fbcdn.net/o1/v/t2/f2/m86/AQMCalTyHXplaJhMVbsQ_0Zu66w-F0QvU5WMW4ATf7iIoveE3tEiCrJjlwtIPcj21A0hZQRzIKLgj8Ip5UqAOBQ.mp4?_nc_cat=110&_nc_oc=Adq-VVwxfB2aZ5rOvLAd3oRXe_8_0jBQZViFxMbEsMmt6x09y-mNC-7IafVxHE9lLCs&_nc_sid=5e9851&_nc_ht=instagram.fabv2-2.fna.fbcdn.net&_nc_ohc=xzkIHKVBfIoQ7kNvwE8Um-G&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuMzYwLmRhc2hfYmFzZWxpbmVfM192MSIsInhwdl9hc3NldF9pZCI6MTc5NDkxMzUwMjQxMDE5MjYsImFzc2V0X2FnZV9kYXlzIjoyOTIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=566b6864e2f9f36c&_nc_vs=HBksFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNjE0MDU2MDQyOTQ5MzkyXzg5MjA1MDk3ODEyMjUzMzc5My5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ZDNENBQjg2Q0VFNTU3RkU5NDZBQUYzNTNGNDFGNkI3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbM6JiSlaniPxUCKAJDMywXQC4Q5WBBiTcYEmRhc2hfYmFzZWxpbmVfM192MREAdf4HZeadAQA&_nc_gid=GI0slvgzC9EixW9ghRvAsg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_11yKdpJJiG-U6BdfA9G2iGCSOE9-WYJ2IUTi-Oclsh8xOccElYaD4rJPEVOZaQzN7pwGIUEDc77w9JSA2wlYl0XBZj6W5lBwr-i4uyQ0ycA3xsQoNf-UZccFM&oh=00_AQW4GO7eDb99jNqCModImcyOsJWpGlVUVRmoQ7qvpW2G5Q&oe=6B23441A"
+  }
+ ],
+ "organic_tracking_token": "eyJ2ZXJzaW9uIjo2LCJwYXlsb2FkIjp7ImlzX2FuYWx5dGljc190cmFja2VkIjp0cnVlLCJ1dWlkIjoiQWZJV0xZUEJkVnVyUElranEweG1YOGYzODQwNzc1ODcyMjM1NzA4NDMxIiwic2VydmVyX3Rva2VuIjoiMTc5NzM0NTU4MzAyMXwzODQwNzc1ODcyMjM1NzA4NDMxfDQ5NzIzNDQ0MXw5NjFjZTAwNzJlZmE3OGYyMmJjMzljZTdmOGVjNWJhYWM4Y2Q1ZDM1NWI5ODViN2U0YTFkZTE1OWIwNzZiZWMyIn0sInNpZ25hdHVyZSI6IiJ9",
+ "__module_operation_PolarisLoggedOutDesktopWWWMediaItem_media_videoPlayerModule": {
+  "__dr": "PolarisLoggedOutDesktopWWWPostMediaVideoPlayer_media$normalization.graphql"
+ },
+ "__module_component_PolarisLoggedOutDesktopWWWMediaItem_media_videoPlayerModule": {
+  "__dr": "PolarisLoggedOutDesktopWWWPostMediaVideoPlayer.react"
+ },
+ "accessibility_caption": "Video by Lance Oca on February 25, 2026.",
+ "usertags": {
+  "in": []
+ },
+ "seo_original_audio": null,
+ "related_topic_pills": [
+  {
+   "seo_canonical_url": null,
+   "topic_id": "cute-dog",
+   "topic_name": "cute dog"
+  }
+ ],
+ "if_is_crawler": null,
+ "__module_operation_PolarisLoggedOutMobileMediaItem_media_videoData": {
+  "__dr": "PolarisLoggedOutMobilePostMediaVideoPlayer_media$normalization.graphql"
+ },
+ "__module_component_PolarisLoggedOutMobileMediaItem_media_videoData": {
+  "__dr": "PolarisLoggedOutMobilePostMediaVideoPlayer.react"
+ }
+}
