@@ -15,6 +15,7 @@
   <img alt="Rust core" src="https://img.shields.io/badge/Rust-UniFFI-000000?logo=rust&logoColor=white">
   <a href="https://github.com/CaringStark/goat-downloader/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/CaringStark/goat-downloader?label=release&color=FF5A1F"></a>
   <a href="https://github.com/CaringStark/goat-downloader/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/CaringStark/goat-downloader/total?label=downloads&color=FF5A1F"></a>
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/github/license/CaringStark/goat-downloader?color=FF5A1F"></a>
 </p>
 
 Goat Downloader is a sideloaded Android app: a Rust extraction and download core behind a Kotlin + Jetpack Compose shell. No ads, no trackers, no analytics, no account of its own.
@@ -123,3 +124,7 @@ Declared by Goat Downloader: `INTERNET`, `FOREGROUND_SERVICE`, `FOREGROUND_SERVI
 - **Figtree** font — SIL Open Font License (licence at `android/app/src/main/assets/licenses/OFL-Figtree.txt`)
 - UniFFI + JNA (Rust ↔ Kotlin bridge), Rust crates (reqwest, serde, etc.)
 - Jetpack Compose / Material 3, Media3, Coil + coil-video, WorkManager, kotlinx.coroutines
+
+## License
+
+[MIT](LICENSE) © 2026 CaringStark. Third-party components remain under their own licenses — see [Third-party](#third-party).
