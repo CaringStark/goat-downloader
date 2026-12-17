@@ -19,6 +19,7 @@ import androidx.work.workDataOf
 import dev.snag.app.SettingsRepository
 import dev.snag.app.SnagApplication
 import dev.snag.app.Naming
+import dev.snag.app.userMessage
 import dev.snag.app.download.DownloadWorker
 import dev.snag.core.MediaItem
 import dev.snag.core.MediaKind
@@ -91,7 +92,7 @@ class ResolveViewModel(app: Application) : AndroidViewModel(app) {
                 }
             } catch (e: Exception) {
                 _state.update {
-                    it.copy(loading = false, result = null, error = friendly(e.message))
+                    it.copy(loading = false, result = null, error = friendly(e))
                 }
             }
         }
@@ -301,8 +302,9 @@ class ResolveViewModel(app: Application) : AndroidViewModel(app) {
         return match.value.trimEnd('.', ',', ')', ']', '"', '\'')
     }
 
-    private fun friendly(message: String?): String {
-        val m = message?.trim().orEmpty()
+    private fun friendly(error: Throwable): String {
+        error.userMessage()?.let { return it }
+        val m = error.message?.trim().orEmpty()
         return when {
             m.contains("unsupported link", true) -> "That link isn't supported yet."
             m.contains("no post found", true) -> "Couldn't find a post in that link."

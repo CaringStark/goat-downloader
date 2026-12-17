@@ -15,8 +15,10 @@ import androidx.work.ForegroundInfo
 import androidx.work.WorkerParameters
 import dev.snag.app.Naming
 import dev.snag.app.SnagApplication
+import dev.snag.app.userMessage
 import androidx.work.workDataOf
 import dev.snag.app.MainActivity
+import dev.snag.core.DownloadException
 import dev.snag.core.DownloadObserver
 import dev.snag.core.downloadToFile
 import kotlinx.coroutines.Dispatchers
@@ -107,10 +109,11 @@ class DownloadWorker(appContext: Context, params: WorkerParameters) :
             } catch (e: Exception) {
                 ticker.cancel()
                 tempFile.delete()
-                val message = e.message ?: "Download failed"
-                if (cancelled.get() || message.contains("cancel", ignoreCase = true)) {
+                val raw = e.message.orEmpty()
+                if (cancelled.get() || e is DownloadException.Cancelled || raw.contains("cancel", ignoreCase = true)) {
                     Result.failure(workDataOf(KEY_ERROR to "Cancelled"))
                 } else {
+                    val message = e.userMessage() ?: raw.takeIf { it.isNotBlank() } ?: "Download failed"
                     Result.failure(workDataOf(KEY_ERROR to message))
                 }
             }
